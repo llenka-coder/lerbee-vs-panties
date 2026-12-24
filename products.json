@@ -3,6 +3,8 @@
  "kind": "Трусы",
  "variant": "panties",
  "price": 4,
+ "page_size": 10,
+ "pages_count": 13,
  "models_count": 125,
  "colors_count": 1052,
  "models": [
@@ -16,6 +18,8 @@
    "desc": "The Takeaway: Feminine fun for every day\nA flirty top-drawer essential that's comfy enough for daily wear, featuring a comfy rib knit, luxe lace trim, and a cheeky amount of coverage.\n• Rib knit detail\n• Stretch lace trim\n• Supersoft lace with Forever Stretch technology\n• Moderate back coverage​\n• Partially made from recycled materials\n• Imported",
    "fab": "Body 95% COTTON 5% ELASTANE trim 62% RECYCLED POLYAMIDE 23% POLYAMIDE 15% ELASTANE gusset 100% COTTON\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.95,
+   "discount": 69,
    "cover": "img/covers/11254302.jpg",
    "sizes": [
     "XXS",
@@ -957,6 +961,8 @@
    "desc": "The Takeaway: Two words—new + improved\nYour fave everyday essential got a glow up: She’s softer, comfier, and even stretchier than before. Not to mention, nearly invisible under clothing (yep—even Leggings), and now with a bonded gusset. *crowd goes wild*\n• Super-soft and comfy fabric\n• 4-way stretch moves with you\n• Nearly invisible under clothing\n• Raw-cut seams\n• 100% cotton bonded gusset\n• Moderate back coverage: shows a little, but not all\n• Imported",
    "fab": "Body: 82% Recycled Polyamide 18% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.95,
+   "discount": 69,
    "cover": "img/covers/11278326.jpg",
    "sizes": [
     "XXS",
@@ -1845,6 +1851,8 @@
    "desc": "When we say no-show, we really mean it. Our best-selling Panty collection is made with silky-smooth microfiber that comfortably hugs your curves and raw-cut edges that banish visible Panty lines, even under your tightest clothes.\n• Nearly invisible finish under clothing\n• Seamless, bonded cotton gusset panel lays flat\n• Ultra-sleek microfiber is seamless & comfortable\n• 360º Stretch moves with you\n• Breathable, wicking material helps keep you cool and dries in a flash\n• Low rise\n• Minimal back coverage: lots of cheek peek\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 82% Recycled Polyamide 18% Elastane\ngusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11261855.jpg",
    "sizes": [
     "XS",
@@ -2576,6 +2584,8 @@
    "desc": "The Takeaway: Bikini meets Thong meets everyday comfort\nYour new fave Panty has entered the chat: This soft and stretchy go-to is made complete with a slim elastic waistband and covers just enough.\n• Rise: low and V-dipped\n• Soft cotton-modal blend with a hint of stretch\n• PINK mini logo waistband\n• Minimal back coverage: lots of cheek peek\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.95,
+   "discount": 73,
    "cover": "img/covers/11275526.jpg",
    "sizes": [
     "XS",
@@ -3201,6 +3211,8 @@
    "desc": "Women agree: Our top-rated Lacie Panties are now even softer and stretchier than ever for superior comfort.\nFeel the difference for yourself with this cute Cheeky that will make you want to restock your Panty drawer with all our pretty, new lace styles.\n• Low rise\n• Our softest lace ever with enhanced stretch\n• Wear test-approved for comfort\n• Knit-in logo detailing\n• Scalloped trim\n• Minimal back coverage: lots of cheek peek\n• Cotton gusset panel\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 77% Recycled Polyamide 12% Polyamide 11% Elastane\nGusset: 100% Cotton\nWaist: 74% Recycled Polyamide 15% Polyamide 11% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11251139.jpg",
    "sizes": [
     "XS",
@@ -3803,6 +3815,8 @@
    "desc": "The Takeaway: Two words—new + improved\nYour fave everyday essential got a glow up: She’s softer, comfier, and even stretchier than before. Not to mention, nearly invisible under clothing (yep—even Leggings), and now with a bonded gusset. *crowd goes wild*\n• Super-soft and comfy\n• 4-way stretch moves with you\n• 100% cotton bonded gusset\n• Nearly invisible under clothing\n• Raw-cut seams\n• Full back coverage: shows curves\n• Imported",
    "fab": "Body: 82% Recycled Polyamide 18% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.95,
+   "discount": 69,
    "cover": "img/covers/11278324.jpg",
    "sizes": [
     "XS",
@@ -4339,6 +4353,8 @@
    "desc": "Our everyday Bikini comes in a cotton-modal blend that's buttery soft, in a collectible mix of colors and prints.\n• Mid rise\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 10.5,
+   "discount": 62,
    "cover": "img/covers/11244855.jpg",
    "sizes": [
     "XS",
@@ -4806,6 +4822,8 @@
    "desc": "The Takeaway: A hug for your hips\nA super-comfy and made-for-every-day style that's a must for every Panty collection, cut in a soft, cotton blend that moves with you.\n• Rise: low\n• Soft cotton-modal blend with a hint of stretch\n• PINK logo elastic waistband\n• Full coverage: shows curves\n• Imported",
    "fab": "Body/Gusset: 57% COTTON 38% MODAL 5% ELASTANE\nElastic: 76% POLYAMIDE 12% POLYESTER 12% ELASTANE\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.95,
+   "discount": 69,
    "cover": "img/covers/11245835.jpg",
    "sizes": [
     "XXS",
@@ -5224,6 +5242,8 @@
    "desc": "Throwback style is hot and low-rise everything is the moment. This pair is made in our soft, stretchy lace with an on-trend, hip-slung Boyshort silhouette.\n• Ultra-low rise\n• Our softest, stretchiest lace ever\n• Knit-in logo details\n• Cotton gusset panel\n• Full back coverage: shows curves\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 77% Recycled Polyamide 12% Polyamide 11% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11265353.jpg",
    "sizes": [
     "XS",
@@ -5677,6 +5697,8 @@
    "desc": "When we say no-show, we really mean it. Our best-selling Panty collection is made with silky-smooth microfiber that comfortably hugs your curves and raw-cut edges that banish visible Panty lines, even under your tightest clothes.\n• Nearly invisible finish under clothing\n• Seamless, bonded cotton gusset panel lays flat\n• Ultra-sleek microfiber is seamless & comfortable\n• 360º Stretch moves with you\n• Breathable, wicking material helps keep you cool and dries in a flash\n• High rise\n• Full back coverage: shows curves\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 82% Recycled Polyamide 18% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11273909.jpg",
    "sizes": [
     "XS",
@@ -6101,6 +6123,8 @@
    "desc": "The Takeaway: Extra coverage, extra cute\nMeet the elite dorm-drawer Boyshort—soft and stretchy cotton-modal fabric, super sweet deets, and zero cheek peek. A new fave you'll wanna wear all day, every day.\n• Soft cotton-modal blend with a hint of stretch\n• Bow appliqué\n• Lace trim\n• Full back coverage: shows curves\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane Exclusive of Decoration",
    "price": 4,
+   "orig_price": 14.95,
+   "discount": 73,
    "cover": "img/covers/11264688.jpg",
    "sizes": [
     "XXS",
@@ -6503,6 +6527,8 @@
    "desc": "Comfy and cool. Our everyday Brief comes in a cotton-modal blend that's buttery soft, with a flattering high-cut leg.\n• High rise\n• High-cut leg\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 10.5,
+   "discount": 62,
    "cover": "img/covers/11244849.jpg",
    "sizes": [
     "XS",
@@ -6854,6 +6880,8 @@
    "desc": "Our everyday Hiphugger—with the perfect, full-coverage fit—comes in a cotton-modal blend that's buttery soft, with a touch of stretch.\n• Mid rise\n• Logo waistband\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 10.5,
+   "discount": 62,
    "cover": "img/covers/11244850.jpg",
    "sizes": [
     "XS",
@@ -7242,6 +7270,8 @@
    "desc": "The Takeaway: Your fave just got cuter\nExtra soft fabric and juuuust the right amount of coverage make this cheeky Panty a must-have.\n• Soft cotton-modal blend with a hint of stretch\n• Moderate back coverage: shows a little but not all\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane Exclusive of Decoration",
    "price": 4,
+   "orig_price": 10.95,
+   "discount": 63,
    "cover": "img/covers/11245846.jpg",
    "sizes": [
     "XS",
@@ -7592,6 +7622,8 @@
    "desc": "The Takeaway: A hug for your hips\nA super-comfy and made-for-every-day style that's a must for every Panty collection, cut in a soft, cotton blend that moves with you.\n• Rise: low\n• Soft cotton-modal blend with a hint of stretch\n• PINK logo elastic waistband\n• Full coverage: shows curves\n• Imported",
    "fab": "Body/Gusset: 57% COTTON 38% MODAL 5% ELASTANE\nElastic: 48% POLYAMIDE 37% POLYESTER 15% ELASTANE\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.95,
+   "discount": 69,
    "cover": "img/covers/11245834.jpg",
    "sizes": [
     "XXS",
@@ -7911,6 +7943,8 @@
    "desc": "The Takeaway: Covert cotton comfort\nIntroducing the new star of your rotation: An essential style crafted from a soft and stretchy, curve-hugging fabric with raw-cut edges so you can say buh-bye to Panty lines. A touch of lace adds a girly vibe.\n• Soft and comfy stretch-cotton\n• Raw-cut edges are nearly invisible under clothing\n• Super-soft lace with ForeverStretch™ technology at waistband\n• 100% cotton gusset\n• Moderate back coverage: shows a little, but not all\n• Imported",
    "fab": "Body: 83% Cotton 17% Elastane\nTrim: 62% Recycled Polyamide 23% Polyamide 15% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.95,
+   "discount": 73,
    "cover": "img/covers/11272815.jpg",
    "sizes": [
     "XXS",
@@ -8279,6 +8313,8 @@
    "desc": "The Takeaway: Covert cotton comfort\nIntroducing the new star of your rotation: An essential style crafted from a soft and stretchy, curve-hugging fabric with raw-cut edges so you can say buh-bye to Panty lines. A touch of lace adds a girly vibe.\n• Soft and comfy stretch-cotton\n• Raw-cut edges are nearly invisible under clothing\n• Super-soft lace with ForeverStretch™ technology at waistband\n• 100% cotton gusset\n• Full back coverage: shows curves\n• Imported",
    "fab": "Body: 83% Cotton 17% Elastane\nTrim: 62% Recycled Polyamide 23% Polyamide 15% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.95,
+   "discount": 73,
    "cover": "img/covers/11272813.jpg",
    "sizes": [
     "XS",
@@ -8621,6 +8657,8 @@
    "desc": "The Takeaway: Two words—new + improved\nYour fave everyday Boyshort Panty got a glow up: She’s softer, comfier, and even stretchier than before. Not to mention, nearly invisible under clothing (yep—even Leggings), and now with a bonded gusset. *crowd goes wild*\n• Super-soft and comfy fabric\n• 4-way stretch moves with you\n• Nearly invisible under clothing\n• Raw-cut seams\n• 100% cotton bonded gusset\n• Full back coverage: shows curves\n• Imported",
    "fab": "Body: 82% Recycled Polyamide 18% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.95,
+   "discount": 69,
    "cover": "img/covers/11278322.jpg",
    "sizes": [
     "XS",
@@ -8945,6 +8983,8 @@
    "desc": "Comfy and cool. Our classic String Bikini comes in a cotton-modal blend that's buttery soft, with a touch of stretch. Pick your favorites from our array of colors and seasonal prints.\n• Mid rise\n• Supersoft cotton-modal blend with stretch\n• String waist\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 10.5,
+   "discount": 62,
    "cover": "img/covers/11244851.jpg",
    "sizes": [
     "XS",
@@ -9259,6 +9299,8 @@
    "desc": "The Takeaway: Covert cotton comfort\nIntroducing the new star of your rotation: An essential style crafted from a soft and stretchy, curve-hugging fabric with raw-cut edges so you can say buh-bye to Panty lines. A touch of lace adds a girly vibe.\n• Soft and comfy stretch-cotton\n• Raw-cut edges are nearly invisible under clothing\n• Super-soft lace with ForeverStretch™ technology at waistband\n• 100% cotton gusset\n• Full back coverage: shows curves\n• Imported",
    "fab": "Body: 83% Cotton 17% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.95,
+   "discount": 73,
    "cover": "img/covers/11290241.jpg",
    "sizes": [
     "XS",
@@ -9540,6 +9582,8 @@
    "desc": "Supersoft, stretch cotton-modal offers cool comfort in a Cheeky perfect for wearing every day. Complete with our new, softer-and-stretchier lace at the waist and legs.\n• Mid rise\n• Now with a higher rise in back\n• New & improved stretch lace details\n• Minimal back coverage: lots of cheek peek\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane lace: 58% Recycled Polyamide 27% Polyamide 15% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11260609.jpg",
    "sizes": [
     "XS",
@@ -9823,6 +9867,8 @@
    "desc": "Our ultra-soft-and-stretchy brief features a flattering, high-cut leg and a one-of-a-kind fit that seems to disappear under clothes.\n• Mid rise\n• Now with a higher rise in back\n• Soft elastic waistband\n• High-cut leg\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body: 87% Polyamide 13% Elastane\nGusset: 88% Polyamide 12% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11245358.jpg",
    "sizes": [
     "XS",
@@ -10103,6 +10149,8 @@
    "desc": "The Takeaway: You need way more than one\nA perfect-for-every-day style made from a comfy stretch-cotton blend that moves with you, finished with an iconic PINK waistband.\n• Rise: low\n• Soft cotton-modal blend with a hint of stretch\n• PINK logo elastic waistband\n• Full back coverage: shows curves\n• Imported",
    "fab": "Body/Gusset: 57% COTTON 38% MODAL 5% ELASTANE\nElastic: 76% POLYAMIDE 12% POLYESTER 12% ELASTANE\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.95,
+   "discount": 69,
    "cover": "img/covers/11245837.jpg",
    "sizes": [
     "XS",
@@ -10355,6 +10403,8 @@
    "desc": "When we say no-show, we really mean it. Our best-selling Panty collection is made with second-skin microfiber that comfortably hugs your curves plus raw-cut edges to banish visible Panty lines. This updated Boyshort is cut with an on-trend low rise.\n• Low rise\n• Ultra-sleek microfiber is seamless & comfortable\n• Breathable, wicking material helps keep you cool and dries in a flash\n• 360º Stretch moves with you\n• Nearly invisible finish under clothing\n• Seamless, bonded cotton gusset lays flat\n• Full back coverage: shows curves\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 82% Recycled Polyamide 18% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11290373.jpg",
    "sizes": [
     "XS",
@@ -10627,6 +10677,8 @@
    "desc": "When we say no-show, we really mean it. Our best-selling Panty collection is made with silky-smooth microfiber—here, in a versatile Mid-Rise Bikini—that comfortably hugs your curves plus raw-cut edges to banish visible Panty lines.\n• Mid rise\n• Ultra-sleek microfiber is seamless & comfortable\n• 360º Stretch moves with you\n• Nearly invisible finish under clothing\n• Seamless, bonded cotton gusset lays flat\n• Moderate back coverage: shows a little but not all\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 82% Recycled Polyamide 18% Elastane Gusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11292975.jpg",
    "sizes": [
     "XS",
@@ -10886,6 +10938,8 @@
    "desc": "This classic-cut panty smooths everything over in a buttery, seamless material with a nearly invisible look and feel.\n• Mid rise\n• Soft elastic waistband\n• Moderate back coverage: shows some but not all\n• Machine wash\n• Imported",
    "fab": "Body: 87% Polyamide 13% Elastane\nGusset: 88% Polyamide 12% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11222509.jpg",
    "sizes": [
     "XS",
@@ -11154,6 +11208,8 @@
    "desc": "Our smooth, stretchy fabric molds to your curves for a one-of-a-kind fit that seems to disappear under clothes.\n• Low rise\n• Now with a higher rise in back\n• Soft elastic waistband\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body: 87% Polyamide 13% Elastane\nGusset: 88% Polyamide 12% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11245364.jpg",
    "sizes": [
     "XS",
@@ -11421,6 +11477,8 @@
    "desc": "The Takeaway: The romance is real\nComfy cotton, flirty lace, and perfect everyday coverage. See? True love DOES exist, because we're clearly in our feels for this V-day-ready Panty. Add to cart ASAP—you’ll be heartbroken if you miss out.\n• Wink = flirty and fun, just like you\n• Comfy stretch cotton\n• Lace trims\n• Strappy waistbands\n• 100% cotton gusset\n• Moderate back coverage: shows a little but not all\n• Imported",
    "fab": "Body: 95% Cotton 5% Elastane\nLace: 55% Recycled Polyamide 33% Polyamide 12% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.95,
+   "discount": 69,
    "cover": "img/covers/11275575.jpg",
    "sizes": [
     "XS",
@@ -11669,6 +11727,8 @@
    "desc": "The Takeaway: Comfort that doesn't compromise on cute\nLove the flirty look of lace, but still wanna prioritize feeling comfy? Good news: this Panty—in a super sweet silhouette, btw—gets you both.\n• Soft cotton-modal blend with a hint of stretch\n• Lace trims\n• Ring hardware at waistbands\n• High-cut leg\n• Moderate back coverage: shows a little but not all\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane; Trim: 55% Recycled Polyamide, 33% Polyamide, 12% Elastane Exclusive of Decoration",
    "price": 4,
+   "orig_price": 14.95,
+   "discount": 73,
    "cover": "img/covers/11270828.jpg",
    "sizes": [
     "XS",
@@ -11891,6 +11951,8 @@
    "desc": "The Takeaway: Extra coverage, extra cute\nMeet the elite dorm-drawer Boyshort Panty—soft cotton-modal blend, super sweet retro deets, and zero cheek peek. A new fave you'll wanna wear all day, every day.\n• Soft and stretchy cotton-modal blend\n• Full back coverage: shows curves\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.95,
+   "discount": 73,
    "cover": "img/covers/11287722.jpg",
    "sizes": [
     "XXS",
@@ -12088,6 +12150,8 @@
    "desc": "Sweet nothings. This fits-just-right, everyday Panty is extra-soft and comfy—from the premium cotton-modal fabric to the stretchy lace trim. So lightweight and airy, customers say it feels like wearing nothing at all.\n• Low rise\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Soft lace trim\n• Rosette accent\n• Moderate back coverage: shows a little but not all\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nlace: 58% Recycled Polyamide 27% Polyamide 15% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11249624.jpg",
    "sizes": [
     "XS",
@@ -12299,6 +12363,8 @@
    "desc": "With the smooth fit and everyday comfort you need, this supersoft cotton-modal Hiphugger features our signature, stretchy logo waistband.\n• Mid rise\n• Now with a higher rise in back\n• Full back coverage: shows curves\n• Soft logo elastic waistband\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane\nWaistband: 83% Polyamide, 9% Polyester, 8% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11246350.jpg",
    "sizes": [
     "XS",
@@ -12498,6 +12564,8 @@
    "desc": "This short-and-sweet panty smooths everything over in a buttery, seamless material.\n• Mid rise\n• Soft elastic waistband\n• Full coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body: 87% Polyamide, 13% Elastane Gusset: 88% Polyamide, 12% Elastane Exclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11220716.jpg",
    "sizes": [
     "XS",
@@ -12716,6 +12784,8 @@
    "desc": "The Takeaway: Your hips need a hug\nA clean cut and a comfy, seamless design make these Hiphuggers a must-have pair.\n• Seamless = sleek construction for an effortless vibe\n• Soft and stretchy fabric\n• Comfortably constructed with minimal seams\n• Full back coverage: shows curves\n• Imported",
    "fab": "Body: 90% Polyamide 10% Elastane\nGusset: 92% Polyamide 8% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.95,
+   "discount": 69,
    "cover": "img/covers/11281102.jpg",
    "sizes": [
     "XS",
@@ -12906,6 +12976,8 @@
    "desc": "When we say no-show, we really mean it. Our best-selling Panty collection is made with silky-smooth microfiber—here, with a sexy, glossy sheen—that comfortably hugs your curves plus bonded edges to banish visible Panty lines.\n• Mid rise\n• High-cut leg\n• Nearly invisible finish under clothing\n• Ultra-sleek, seamless microfiber with a high-shine finish\n• 360º Stretch comfort\n• Seamless, bonded cotton gusset lays flat\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body: 79% Polyamide 21% Elastane Gusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11291902.jpg",
    "sizes": [
     "XS",
@@ -13083,6 +13155,8 @@
    "desc": "When we say no-show, we really mean it. Our best-selling Panty collection is made with silky-smooth microfiber that comfortably hugs your curves and raw-cut edges that banish visible panty lines, even under your tightest clothes. A cross-strap detail in back is a sexy touch.\n• Nearly invisible finish under clothing\n• Seamless, bonded cotton gusset panel lays flat\n• Ultra-sleek microfiber is seamless & comfortable\n• 360º Stretch moves with you\n• Breathable, wicking material helps keep you cool and dries in a flash\n• Low rise\n• Minimal back coverage: lots of cheek peek\n• Crisscross cut-out detail in back\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 82% Recycled Polyamide 18% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11273597.jpg",
    "sizes": [
     "XS",
@@ -13266,6 +13340,8 @@
    "desc": "Everyday Panties don't get comfier than these, made in superior cotton soft-spun with buttery modal and finished with curve-hugging stretch. A touch of lace completes these low-rise Boyshorts.\n• Low rise\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Stretchy lace trim at waist and legs\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11298914.jpg",
    "sizes": [
     "XS",
@@ -13443,6 +13519,8 @@
    "desc": "This season, our famously comfy Logo Cotton Hiphugger is putting on the glitz with dazzling rhinestone details all along the waistband.\n• Low rise\n• Stretchy elastic waistband\n• Crystal-embellished logo detailing\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 89% Polyamide 11% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11293755.jpg",
    "sizes": [
     "XS",
@@ -13630,6 +13708,8 @@
    "desc": "The Takeaway: For your unbothered era\nA classic String Bikini silhouette you'll reach for every day with cotton comfort you don't have to think twice about.\n• Soft cotton-modal blend with a hint of stretch\n• Strappy elastic waistbands\n• Moderate back coverage: shows a little but not all\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane Exclusive of Decoration",
    "price": 4,
+   "orig_price": 10.95,
+   "discount": 63,
    "cover": "img/covers/11251103.jpg",
    "sizes": [
     "XS",
@@ -13795,6 +13875,8 @@
    "desc": "The Takeaway: You need way more than one\nA perfect-for-every-day style made from a comfy stretch-cotton blend that moves with you, finished with an iconic PINK waistband.\n• Rise: low\n• Soft cotton-modal blend with a hint of stretch\n• PINK logo elastic waistband\n• Full back coverage: shows curves\n• Imported",
    "fab": "Body/Gusset: 57% COTTON 38% MODAL 5% ELASTANE\nElastic: 48% POLYAMIDE 37% POLYESTER 15% ELASTANE\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.95,
+   "discount": 69,
    "cover": "img/covers/11245838.jpg",
    "sizes": [
     "XS",
@@ -13950,6 +14032,8 @@
    "desc": "Exceptionally soft with lots of curve-loving stretch, our top-rated lace Panties are a brilliant combo of comfort and sexiness. A bow-topped back cut-out is a tantalizing touch to this must-have Cheeky.\n• Mid rise\n• Back keyhole cut-out detail\n• Our softest, stretchiest lace ever\n• Knit-in logo detailing\n• Scalloped trim\n• Ribbon bow accent\n• Cotton gusset panel\n• Minimal back coverage: lots of cheek peek\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 77% Recycled Polyamide/ 12% Polyamide/ 11% Elastane\nTrim: 58% Recycled Polyamide/ 27% Polyamide/ 15% Elastane\nGusset: 100% Cotton\nExclusive of decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11285526.jpg",
    "sizes": [
     "XS",
@@ -14108,6 +14192,8 @@
    "desc": "With the smooth fit and everyday comfort you need, this short-and-sweet Panty features our supersoft, cotton-modal blend.\n• Mid rise\n• Now with a higher rise in back\n• Full back coverage: shows curves\n• Soft logo elastic waistband\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane\nWaistband: 83% Polyamide, 9% Polyester, 8% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11246347.jpg",
    "sizes": [
     "XS",
@@ -14265,6 +14351,8 @@
    "desc": "Our classic logo elastic waist tops off this full-coverage pair, crafted in a supersoft blend of cotton and modal.\n• High rise\n• Soft cotton-modal with stretch\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane\nWaistband: 83% Polyamide, 9% Polyester, 8% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11245599.jpg",
    "sizes": [
     "XS",
@@ -14434,6 +14522,8 @@
    "desc": "This season, our famously comfy Logo Cotton 90s Brief is putting on the glitz with dazzling rhinestone details all along the waistband.\n• Mid rise\n• High-cut leg\n• Stretchy elastic waistband\n• Crystal-embellished logo detailing\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 89% Polyamide 11% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295378.jpg",
    "sizes": [
     "XS",
@@ -14603,6 +14693,8 @@
    "desc": "When we say no-show, we really mean it. Our best-selling Panty collection is made with second-skin microfiber that comfortably hugs your curves plus raw-cut edges to banish visible Panty lines. This new, low-rise Boyshort is detailed with a sexy, strappy accent.\n• Low rise\n• Crisscross cut-out detail in back\n• Ultra-sleek microfiber is seamless & comfortable\n• Breathable, wicking material helps keep you cool and dries in a flash\n• 360º Stretch moves with you\n• Nearly invisible finish under clothing\n• Seamless, bonded cotton gusset lays flat\n• Full back coverage: shows curves\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 82% Recycled Polyamide 18% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11290372.jpg",
    "sizes": [
     "XS",
@@ -14747,6 +14839,8 @@
    "desc": "This season, our famously comfy Logo Cotton Boyshort is putting on the glitz with dazzling rhinestone details all along the waistband.\n• Mid rise\n• Stretchy elastic waistband\n• Crystal-embellished logo detailing\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 89% Polyamide 11% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11293751.jpg",
    "sizes": [
     "XS",
@@ -14895,6 +14989,8 @@
    "desc": "The Takeaway: Dream Panty, but make it sparkly\nIf you’re looking for flirty details, perfect coverage, and everyday comfort, you found it (yay!). Pretty, curve-hugging floral lace gets a sprinkling of dazzling diamantés on this sweet style.\n• PINK Wink™ = flirty and fun, just like you\n• Super-soft lace with ForeverStretch™ technology\n• Diamanté details\n• 100% cotton gusset\n• Moderate back coverage: shows a little, but not all\n• Imported",
    "fab": "Body: 56% Recycled Polyamide 29% Polyamide 15% Elastane\nTrim: 62% Recycled Polyamide 23% Polyamide 15% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.95,
+   "discount": 73,
    "cover": "img/covers/11255912.jpg",
    "sizes": [
     "XXS",
@@ -15019,6 +15115,8 @@
    "desc": "The Takeaway: Your always-perfect Panty\nNeed a barely-there pair that's ideal for everyday wear? Look no further. This soft, seamless design feels so comfy and covers just enough.\n• Seamless = sleek construction for an effortless vibe\n• Soft and stretchy fabric\n• Comfortably constructed with minimal seams\n• High-cut leg\n• Minimal back coverage: lots of cheek peek\n• Imported",
    "fab": "Body: 90% Polyamide 10% Elastane\nGusset: 92% Polyamide 8% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.95,
+   "discount": 69,
    "cover": "img/covers/11281096.jpg",
    "sizes": [
     "XS",
@@ -15146,6 +15244,8 @@
    "desc": "With a borrowed-from-the-boys look and flattering high waist, you’ll love these supersoft Boyshorts featuring our signature, stretchy logo waistband.\n• High rise\n• Now with a higher rise in back\n• Full back coverage, shows curves\n• Soft logo elastic waistband\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane\nWaistband: 83% Polyamide, 9% Polyester, 8% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11246344.jpg",
    "sizes": [
     "XS",
@@ -15270,6 +15370,8 @@
    "desc": "It's the no-show style you love in a ultra-comfy stretch cotton fabric—what's not to love? Featuring raw-cut edges that keep visible Panty lines at bay.\n• Nearly invisible finish under clothing\n• Seamless, bonded cotton gusset panel lays flat\n• Low rise\n• Minimal back coverage: lots of cheek peek\n• Perfect for workouts and pairing with activewear\n• Machine wash\n• Imported",
    "fab": "Body: 83% Cotton 17% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11273598.jpg",
    "sizes": [
     "XS",
@@ -15396,6 +15498,8 @@
    "desc": "The Takeaway: Extra coverage, extra cute\nMeet the elite dorm-drawer Boyshort—soft and stretchy cotton, super sweet deets, and zero cheek peek. A new fave you'll wanna wear all day, every day.\n• Soft, ribbed cotton with a hint of stretch\n• Henley-style button details\n• 100% cotton gusset\n• Full back coverage: shows curves\n• Imported",
    "fab": "Body: 95% Cotton, 5% Elastane; Gusset: 100% Cotton Exclusive of Decoration",
    "price": 4,
+   "orig_price": 14.95,
+   "discount": 73,
    "cover": "img/covers/11264689.jpg",
    "sizes": [
     "XXS",
@@ -15511,6 +15615,8 @@
    "desc": "Sweet nothings. This fits-just-right, everyday Panty is extra-soft and comfy—from the premium cotton-modal fabric to the stretchy lace trim. So lightweight and airy, it feels like wearing nothing at all, according to our customers. Finished with a sweet lingerie bow.\n• Low rise\n• Crafted in our premium blend featuring US Cotton grown on family farms\n• Supersoft, stretchy lace trim\n• VS satin bow accent\n• Minimal back coverage: lots of cheek peek\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nTrim: 65% Recycled Polyamide 22% Polyamide 13% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11297799.jpg",
    "sizes": [
     "XS",
@@ -15626,6 +15732,8 @@
    "desc": "Throwback inspiration meets right-now styling—introducing the ultra-flattering, French-cut Brief. Updated with unmistakable Victoria's Secret style, our premium, US-cotton blend makes for super softness and unmatched comfort. Our new, oversized-logo waistband adds chic-and-sporty edge.\n• Flattering French cut\n• High rise\n• High-cut leg\n• New, Exploded Logo elastic waistband is supersoft and stretchy\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 74% Polyamide 18% Polyester 8% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11283067.jpg",
    "sizes": [
     "XS",
@@ -15734,6 +15842,8 @@
    "desc": "Underwear that's self-care, this everyday Hiphugger Panty is crafted in our skin-loving blend of top-quality, US-grown cotton and buttery modal with a hint of stretch for super softness and unmatched comfort. Finished with a soft, no-dig waistband and our new, rhinestone-dotted logo charm.\n• Low rise\n• Crystal-embellished logo bow charm at waist\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295372.jpg",
    "sizes": [
     "XS",
@@ -15836,6 +15946,8 @@
    "desc": "Comfy and cool. With a borrowed-from-the-boys look and flattering high waist, this supersoft pair is one you'll love.\n• Soft logo elastic waistband\n• Hits at mid thigh\n• High rise\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane\nWaistband: 48% Polyamide, 37% Polyester, 15% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11214656.jpg",
    "sizes": [
     "XS",
@@ -15946,6 +16058,8 @@
    "desc": "Comfy and cool. With a borrowed-from-the-boys look and flattering high waist, this supersoft pair is one you'll love.\n• High rise\n• Soft elastic logo waistband\n• Hits at mid thigh\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane\nWaistband: 83% Polyamide, 9%Polyester, 8% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11214657.jpg",
    "sizes": [
     "XS",
@@ -16052,6 +16166,8 @@
    "desc": "With a borrowed-from-the-boys look and flattering high waist—you’ll love these supersoft shorties featuring our signature, stretchy logo waistband.\n• Soft logo elastic waistband\n• High rise\n• Full back coverage, shows curves\n• Machine wash\n• Imported",
    "fab": "57% Cotton, 38% Modal, 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11246343.jpg",
    "sizes": [
     "XS",
@@ -16160,6 +16276,8 @@
    "desc": "This season, our famously comfy Logo Cotton Modern Brief is putting on the glitz with dazzling rhinestone details all along the waistband.\n• High rise\n• Stretchy elastic waistband\n• Crystal-embellished logo detailing\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 89% Polyamide 11% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295383.jpg",
    "sizes": [
     "XS",
@@ -16275,6 +16393,8 @@
    "desc": "The Takeaway: A top-drawer staple\nA PINK mini logo waistband adds an *iconic* touch to this curve-hugging pair crafted in a stretchy cotton-modal blend fabric.\n• Soft cotton-modal blend with a hint of stretch\n• PINK mini logo waistband\n• Full back coverage: shows curves\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane Exclusive of Decoration",
    "price": 4,
+   "orig_price": 14.95,
+   "discount": 73,
    "cover": "img/covers/11270824.jpg",
    "sizes": [
     "XXS",
@@ -16368,6 +16488,8 @@
    "desc": "The Takeaway: You need way more than one\nScoop up this comfy style, made from a stretch cotton blend that moves with you.\n• Soft cotton-modal blend\n• PINK mini logo elastic waistband\n• Full back coverage: shows curves\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.95,
+   "discount": 73,
    "cover": "img/covers/11270825.jpg",
    "sizes": [
     "XS",
@@ -16460,6 +16582,8 @@
    "desc": "Outlined with contrasting, slotted-ribbon trim, our comfy-cute cotton Panty is elevated and dressed for the season. A flirty back cut-out adds intrigue.\n• Low rise\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Ribbon slot trim\n• Bow accent\n• Crisscross cut-out detail at center back\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nTrim: 93% Polyamide 7% Elastane Exclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295514.jpg",
    "sizes": [
     "XS",
@@ -16548,6 +16672,8 @@
    "desc": "Outlined with contrasting, slotted-ribbon trim, our comfy-cute, cotton Panty is elevated and dressed for the season. A flirty back cut-out adds intrigue.\n• Low rise\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Ribbon slot trim\n• Bow accent\n• Crisscross cut-out detail at center back\n• Minimal back coverage: lots of cheek peek\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nTrim: 93% Polyamide 7% Elastane Exclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295511.jpg",
    "sizes": [
     "XS",
@@ -16645,6 +16771,8 @@
    "desc": "Our iconic pink heritage stripes make their dazzling debut in sparkling rhinestones on this ultra-comfy, cotton-blend 90s Brief Panty.\n• Mid rise\n• High-cut leg\n• Stretchy elastic waistband\n• Crystal-embellished, striped shine patch\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 89% Polyamide 11% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295377.jpg",
    "sizes": [
     "XS",
@@ -16742,6 +16870,8 @@
    "desc": "When we say no-show, we really mean it. Our best-selling Panty collection is made with silky-smooth microfiber—here, with a shimmery, metallic print—that comfortably hugs your curves plus raw-cut edges to banish visible Panty lines.\n• Low rise\n• Ultra-sleek microfiber is seamless & comfortable\n• Breathable, wicking material helps keep you cool and dries in a flash\n• 360º Stretch moves with you\n• Foil metallic Halloween print\n• Nearly invisible finish under clothing\n• Seamless, bonded cotton gusset lays flat\n• Minimal back coverage: lots of cheek peek\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 82% Recycled Polyamide 18% Elastane Gusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11276867.jpg",
    "sizes": [
     "XS",
@@ -16833,6 +16963,8 @@
    "desc": "Stretchy, lightweight mesh gives this airy Cheeky its next-to-nothing feel. Made to seemingly disappear under even your tightest clothes, our No-Show styles help keep your look streamlined.\n• Mid rise\n• Sheer mesh with 360º Stretch\n• Seam detail at center-back\n• Nearly invisible finish under clothing\n• Cotton gusset panel\n• Minimal back coverage: lots of cheek peek\n• Machine wash\n• Imported",
    "fab": "Body: 64% Polyamide 36% Elastane\nGusset: 100% Cotton Exclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11285744.jpg",
    "sizes": [
     "XS",
@@ -16919,6 +17051,8 @@
    "desc": "Airy mesh is striped with sexy shimmer on our best-selling No-Show Panty. With curve-hugging stretch and edges that banish visible Panty lines, this Cheeky is an everyday essential that keeps your style sleek.\n• Low rise\n• Sheer mesh with foiled metallic stripe pattern\n• 360º Stretch moves with you\n• Ultra-sleek microfiber edges\n• Nearly invisible finish under clothing\n• Cotton gusset panel\n• Minimal back coverage: lots of cheek peek\n• Machine wash\n• Imported",
    "fab": "Body: 87% Polyamide 13% Elastane Trim: 82% Recycled Polyamide 18% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295842.jpg",
    "sizes": [
     "XS",
@@ -17016,6 +17150,8 @@
    "desc": "When we say no-show, we really mean it. Our best-selling Panty collection is made with silky-smooth microfiber that comfortably hugs your curves and raw-cut edges that banish visible panty lines, even under your tightest clothes. A cross-strap detail in back is a sexy touch.\n• Nearly invisible finish under clothing\n• Seamless, bonded cotton gusset panel lays flat\n• Ultra-sleek microfiber is seamless & comfortable\n• 360º Stretch moves with you\n• Breathable, wicking material helps keep you cool and dries in a flash\n• High rise\n• Full back coverage: shows curves\n• Crisscross cut-out detail in back\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 82% Recycled Polyamide 18% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11273908.jpg",
    "sizes": [
     "XS",
@@ -17104,6 +17240,8 @@
    "desc": "Add to heart: Experience shape-defining stretch, seam-free comfort, and stay-put fit—all in this everyday Hiphugger. This season, you'll fall for the super-soft fabric with a dose of cozy texture and a patch detail in front.\n• Low rise\n• Soft elastic waistband\n• Novelty logo patch detail\n• Buttery ribbed, stretchy fabric for total comfort\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body: 93% Polyamide 7% Elastane Gusset: 93% Polyamide 7% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295857.jpg",
    "sizes": [
     "XS",
@@ -17201,6 +17339,8 @@
    "desc": "Our exceptionally soft modal—now with a touch of sparkle—is an elevated, ultra-lightweight fabric with a subtle striped effect and barely there feel. Discover the SoSoft collection rated \"by far, my favorite, most comfortable Panties.\"\n• Low rise\n• Whisper-light, stretchy fabric\n• Shimmery metallic details\n• Supersoft, plant-derived modal fibers sourced from sustainably managed forests\n• Cotton gusset panel\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body: 62% Micro Modal 15% Polyamide 13% Elastane 10% Metallic Fiber\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295390.jpg",
    "sizes": [
     "XS",
@@ -17298,6 +17438,8 @@
    "desc": "Our everyday Bikini comes in a cotton-modal blend that's buttery soft, in a collectible mix of colors and prints.\n• Mid rise\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 10.5,
+   "discount": 62,
    "cover": "img/covers/11276885.jpg",
    "sizes": [
     "XS",
@@ -17382,6 +17524,8 @@
    "desc": "Framed with the daintiest ruffle trim, our soft, cotton-rich Panty gets a romantic refresh. Crafted for everyday comfort, this pair is further refined with our logo patch and mini Lingerie bow.\n• Low rise\n• Supersoft, cotton-modal blend with stretch\n• Ruffled trim\n• Satin bow accent at center front\n• Script logo patch detail in back\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295392.jpg",
    "sizes": [
     "XS",
@@ -17476,6 +17620,8 @@
    "desc": "Topped off with scalloped, dotted lace, this soft-and-comfy, Bikini Panty is pretty in pointelle.\n• Mid rise\n• Pieced lace trim at waist\n• Moderate back coverage: shows a little but not all\n• Partially made from recycled materials\n• Cotton gusset panel\n• Machine wash\n• Imported",
    "fab": "Upper: 81% Polyamide 19% Elastane\nLower Body: 48% Viscose 48% Recycled Polyester 4% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11271828.jpg",
    "sizes": [
     "XS",
@@ -17563,6 +17709,8 @@
    "desc": "CARRYOVER",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane Trim: 61% Recycled Polyamide 28% Polyamide 11% Elastane Exclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11298915.jpg",
    "sizes": [
     "XS",
@@ -17633,6 +17781,8 @@
    "desc": "Throwback inspiration meets right-now styling—introducing the ultra-flattering, French-cut Brief. Updated with unmistakable Victoria's Secret style, our premium, US-cotton blend makes for super softness and unmatched comfort. Our new, oversized-logo waistband adds chic-and-sporty edge.\n• Flattering French cut\n• High rise\n• High-cut leg\n• New, Exploded Logo elastic waistband is supersoft and stretchy\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 49% Polyamide 37% Polyester 14% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11283065.jpg",
    "sizes": [
     "XS",
@@ -17707,6 +17857,8 @@
    "desc": "Your go-to, everyday Boyshort is updated with unmistakable Victoria's Secret style. Our premium, US-cotton blend makes for super softness and unmatched comfort while our new, oversized-logo waistband adds chic-and-sporty edge.\n• Mid rise\n• New, Exploded Logo elastic waistband is supersoft and stretchy\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 74% Polyamide 18% Polyester 8% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11281843.jpg",
    "sizes": [
     "XS",
@@ -17779,6 +17931,8 @@
    "desc": "Your go-to, everyday Hiphugger is updated with unmistakable Victoria's Secret style. Our premium, US-cotton blend makes for super softness and unmatched comfort while our new, oversized-logo waistband adds chic-and-sporty edge.\n• Mid rise\n• New, Exploded Logo elastic waistband is supersoft and stretchy\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 74% Polyamide 18% Polyester 8% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11281847.jpg",
    "sizes": [
     "XS",
@@ -17849,6 +18003,8 @@
    "desc": "Your go-to, high-rise Brief is updated with unmistakable Victoria's Secret style. Our premium, US-cotton blend makes for super softness and unmatched comfort while our new, oversized-logo waistband adds chic-and-sporty edge.\n• High rise\n• New, Exploded Logo elastic waistband is supersoft and stretchy\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 74% Polyamide 18% Polyester 8% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11281840.jpg",
    "sizes": [
     "XS",
@@ -17927,6 +18083,8 @@
    "desc": "Underwear that's self-care, this everyday Boyshort Panty is crafted in our skin-loving blend of top-quality, US-grown cotton and buttery modal with a hint of stretch for super softness and unmatched comfort. Finished with a soft, no-dig waistband and our new, rhinestone-dotted logo charm.\n• Low rise\n• Crystal-embellished logo bow charm at waist\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11293750.jpg",
    "sizes": [
     "XS",
@@ -18001,6 +18159,8 @@
    "desc": "It's the no-show style you love in a ultra-comfy stretch cotton fabric—what's not to love? Featuring raw-cut edges that keep visible Panty lines at bay.\n• Nearly invisible finish under clothing\n• Seamless, bonded cotton gusset panel lays flat\n• High rise\n• Full back coverage: shows curves\n• Perfect for workouts and pairing with activewear\n• Machine wash\n• Imported",
    "fab": "Body: 83% Cotton 17% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11273910.jpg",
    "sizes": [
     "XS",
@@ -18078,6 +18238,8 @@
    "desc": "It's the no-show style you love, now in our dreamy-soft lace bordered with smooth and stretchy, raw-cut microfiber to banish visible Panty lines.\n• Nearly invisible finish under clothing\n• Cotton gusset panel\n• Low rise\n• Minimal back coverage: lots of cheek peek\n• Our softest, stretchiest lace ever\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 77% Recycled Polyamide 12% Polyamide 11% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11274911.jpg",
    "sizes": [
     "XS",
@@ -18149,6 +18311,8 @@
    "desc": "Stretchy, lightweight mesh gives this airy Bikini Panty its next-to-nothing feel. Made to seemingly disappear under even your tightest clothes, our No-Show styles help keep your look streamlined. Now finished with our new, velvety logo.\n• Mid rise\n• Sheer power mesh\n• 360º Stretch moves with you\n• Nearly invisible finish under clothing\n• Velvety, flocked logo detail\n• Cotton gusset panel\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body: 64% Polyamide 36% Elastane Gusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11297821.jpg",
    "sizes": [
     "XS",
@@ -18227,6 +18391,8 @@
    "desc": "Lacy, lay-flat mesh with a playful plaid pattern adds interest to our top-rated No-Show Panty customers call the best on the market. Stretchy, lightweight, and smooth microfiber delivers a barely there feel that comfortably hugs curves with no visible Panty lines.\n• Mid rise\n• Ultra-sleek microfiber is seamless and comfortable\n• Sheer mesh trim at waist with graphic plaid pattern\n• 360º Stretch moves with you\n• Nearly invisible finish under clothing\n• Seamless, bonded cotton gusset panel lays flat\n• Moderate back coverage: shows a little but not all\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 82% Recycled Polyamide 18% Elastane\nTrim: 79% Recycled Polyamide 21% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295832.jpg",
    "sizes": [
     "XS",
@@ -18304,6 +18470,8 @@
    "desc": "Kick off plaid season with our softest take on the perennial pattern. Showcased in velvety flocking on stretchy, airy mesh, it gives this next-to-nothing Boyshort an on-trend upgrade.\n• Low rise\n• Sheer mesh with velvety, flocked plaid pattern\n• 360º Stretch moves with you\n• Nearly invisible finish under clothing\n• Cotton gusset panel\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body: 64% Polyamide 36% Elastane Flocking: 100% Polyamide\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295838.jpg",
    "sizes": [
     "XS",
@@ -18383,6 +18551,8 @@
    "desc": "Our elegant logo script on sheer, lay-flat mesh trim refines this top-rated Cheeky that customers call the best on the market. Stretchy, lightweight, and smooth microfiber delivers a barely there feel that comfortably hugs curves without visible Panty lines.\n• Low rise\n• Ultra-sleek microfiber is seamless and comfortable\n• Sheer mesh trim with script logo details\n• 360º Stretch moves with you\n• Nearly invisible finish under clothing\n• Seamless, bonded cotton gusset panel lays flat\n• Minimal back coverage: lots of cheek peek\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 82% Recycled Polyamide 18% Elastane\nTrim: 89% Polyamide 11% Elastane Gusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295840.jpg",
    "sizes": [
     "XS",
@@ -18459,6 +18629,8 @@
    "desc": "Add to heart: Experience shape-defining stretch, seam-free comfort, and stay-put fit—all in this everyday Bikini Panty. This season, you'll fall for the super-soft fabric with a dose of cozy texture and a patch detail in front.\n• Low rise\n• Soft elastic waistband\n• Novelty logo patch detail\n• Buttery ribbed, stretchy fabric for total comfort\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body: 93% Polyamide 7% Elastane Gusset: 93% Polyamide 7% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295864.jpg",
    "sizes": [
     "XS",
@@ -18536,6 +18708,8 @@
    "desc": "Add to heart: Experience shape-defining stretch, seam-free comfort, and stay-put fit—all in this everyday Boyshort. This season, you'll fall for the super-soft fabric with a dose of cozy texture and a patch detail in front.\n• Low rise\n• Soft elastic waistband\n• Novelty logo patch detail\n• Buttery ribbed, stretchy fabric for total comfort\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body: 93% Polyamide 7% Elastane Gusset: 93% Polyamide 7% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295847.jpg",
    "sizes": [
     "XS",
@@ -18615,6 +18789,8 @@
    "desc": "Add to heart: Experience shape-defining stretch, seam-free comfort, and stay-put fit—all in this everyday Brief. This season, you'll fall for the super-soft fabric with a dose of cozy texture and a patch detail in front.\n• Mid rise\n• Soft elastic waistband\n• Novelty logo patch detail\n• High-cut leg\n• Buttery ribbed, stretchy fabric for total comfort\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body: 93% Polyamide 7% Elastane Gusset: 93% Polyamide 7% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295852.jpg",
    "sizes": [
     "XS",
@@ -18694,6 +18870,8 @@
    "desc": "Shimmer isn't just for special occasions. Rise and shine every day in this subtly sparkly, seamless Panty made in stretchy, stay-put fabric and finished with a soft, no-dig waistband.\n• Low rise\n• Soft elastic waistband\n• Smooth, stretchy fabric with shimmery metallic threads\n• Satin mini bow accent\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 83% Polyamide 9% Metallic Fiber 8% Elastane Exclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295866.jpg",
    "sizes": [
     "XS",
@@ -18768,6 +18946,8 @@
    "desc": "Shimmer isn't just for special occasions. Rise and shine every day in this subtly sparkly, seamless Panty made in stretchy, stay-put fabric and finished with a soft, no-dig waistband.\n• Low rise\n• Soft elastic waistband\n• Smooth, stretchy fabric with shimmery metallic threads\n• Satin mini bow accent\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 83% Polyamide 9% Metallic Fiber 8% Elastane Exclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295859.jpg",
    "sizes": [
     "XS",
@@ -18841,6 +19021,8 @@
    "desc": "Our exceptionally soft modal—now with a touch of sparkle—is an elevated, ultra-lightweight fabric with a subtle striped effect and barely there feel. Discover the SoSoft collection rated \"by far, my favorite, most comfortable Panties.\"\n• Low rise\n• Whisper-light, stretchy fabric\n• Shimmery metallic details\n• Supersoft, plant-derived modal fibers sourced from sustainably managed forests\n• Cotton gusset panel\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body: 62% Micro Modal 15% Polyamide 13% Elastane 10% Metallic Fiber\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295393.jpg",
    "sizes": [
     "XS",
@@ -18920,6 +19102,8 @@
    "desc": "Our newest, exceptionally soft modal is an elevated, ultra-lightweight fabric with a subtle striped effect and barely there feel. Discover the difference with this comfy, high-waisted Boyshort.\n• High rise\n• Logo elastic waistband\n• Whisper-light, stretchy fabric with drop-needle detailing\n• Supersoft, plant-derived modal fibers sourced from sustainably managed forests\n• Full back coverage: shows curves\n• Cotton gusset panel\n• Machine wash\n• Imported",
    "fab": "Body: 94% Micro Modal 6% Elastane\nWaistband: 48% Polyamide 37% Polyester 15% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11271661.jpg",
    "sizes": [
     "XS",
@@ -18987,6 +19171,8 @@
    "desc": "Our everyday Hiphugger—with the perfect, full-coverage fit—comes in a cotton-modal blend that's buttery soft, with a touch of stretch.\n• Mid rise\n• Logo waistband\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 10.5,
+   "discount": 62,
    "cover": "img/covers/11276884.jpg",
    "sizes": [
     "XS",
@@ -19061,6 +19247,8 @@
    "desc": "Our buttery, cotton-modal blend is backed up with sexy, sheer mesh on this Bikini Panty. Soft-touch chenille adds luxe texture to our all-over logo pattern in back.\n• Low rise\n• Supersoft, cotton-modal blend in front\n• Sheer mesh with plush logo pattern in back\n• Ruched back details\n• Moderate back coverage: shows a little but not all\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Front: 57% Cotton 38% Modal 5% Elastane\nBack: 49% Recycled Polyester 32% Polyester 19% Elastane\nGusset: 57% Cotton 38% Modal 5% Elastane Exclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295391.jpg",
    "sizes": [
     "XS",
@@ -19122,6 +19310,8 @@
    "desc": "Our buttery, cotton-modal blend is backed up with sexy, sheer mesh on this Hiphugger Panty. Soft-touch chenille adds luxe texture to our all-over logo pattern in back.\n• Low rise\n• Supersoft, cotton-modal blend in front\n• Sheer mesh lace with plush logo pattern in back\n• Ruched back details\n• Full back coverage: shows curves\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Front: 57% Cotton 38% Modal 5% Elastane\nBack: 49% Recycled Polyester 32% Polyester 19% Elastane\nGusset: 57% Cotton 38% Modal 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11293768.jpg",
    "sizes": [
     "XS",
@@ -19183,6 +19373,8 @@
    "desc": "Sweet nothings. This fits-just-right, everyday Panty is extra-soft and comfy—from the premium cotton-modal fabric to the stretchy lace trim. So lightweight and airy, customers say it feels like wearing nothing at all.\n• Low rise\n• Crafted in our premium blend featuring US Cotton grown on family farms\n• Supersoft, stretchy lace trim\n• Logo bow accent\n• Moderate back coverage: shows a little but not all\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane Lace: 65% Recycled Polyamide 22% Polyamide 13% Elastane Exclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11297800.jpg",
    "sizes": [
     "XS",
@@ -19244,6 +19436,8 @@
    "desc": "Our newest lace hits the spot with its dotted, geometric design, giving this body-hugging Cheeky its modern look and feel.\n• Low rise\n• Soft and stretchy lace\n• Graphic, dotted lattice pattern\n• Cotton gusset panel\n• Minimal back coverage: lots of cheek peek\n• Machine wash\n• Imported",
    "fab": "Body: 84% Polyamide 16% Elastane\nLace: 86% Polyamide 14% Elastane\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11290476.jpg",
    "sizes": [
     "XS",
@@ -19300,6 +19494,8 @@
    "desc": "Throwback inspiration meets right-now styling in the ultra-flattering, French-cut Brief. Crafted in our skin-loving blend of top-quality cotton and buttery modal with a hint of stretch for super softness and unmatched comfort. Finished with our signature logo waistband.\n• Flattering French cut\n• High rise\n• High-cut leg\n• Soft and stretchy, logo elastic waistband\n• Crafted in our premium blend featuring US Cotton grown on family farms\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 48% Polyamide 37% Polyester 15% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11295379.jpg",
    "sizes": [
     "XS",
@@ -19361,6 +19557,8 @@
    "desc": "Throwback inspiration meets right-now styling in the ultra-flattering, French-cut Brief. Crafted in our skin-loving blend of top-quality cotton and buttery modal with a hint of stretch for super softness and unmatched comfort. Finished with our signature logo waistband.\n• Flattering French cut\n• High rise\n• High-cut leg\n• Soft and stretchy, logo elastic waistband\n• Crafted in our premium blend featuring US Cotton grown on family farms\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 83% Polyamide 9% Polyester 8% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11295380.jpg",
    "sizes": [
     "XS",
@@ -19422,6 +19620,8 @@
    "desc": "With the smooth fit and seamless look you need, this supersoft cotton-modal hiphugger features our signature, stretchy logo waistband.\n• Soft logo elastic waistband\n• Mid rise\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane\nWaistband: 48% Polyamide, 37% Polyester, 15% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11246349.jpg",
    "sizes": [
     "XS",
@@ -19481,6 +19681,8 @@
    "desc": "Our comfy and soft cotton-modal Brief gets a modern update with a higher rise along with the full coverage you love. Finished with our classic logo waistband.\n• High rise\n• Soft logo elastic waistband\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane\nWaistband: 48% Polyamide, 37% Polyester, 15% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11246901.jpg",
    "sizes": [
     "XS",
@@ -19542,6 +19744,8 @@
    "desc": "An everyday indulgence, our ultra-soft Hiphugger Panty starts with top-quality, US cotton for comfort you can really feel good about. The minimal design is topped with a soft, stay-put waistband finished with a bit of signature bling—our new, heritage-stripe logo patch in glittering rhinestones.\n• Low rise\n• Stretchy elastic waistband\n• Crystal-embellished, striped shine patch\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 89% Polyamide 11% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11293754.jpg",
    "sizes": [
     "L",
@@ -19594,6 +19798,8 @@
    "desc": "Kick off plaid season with our softest take on the perennial pattern. Showcased in velvety flocking on stretchy, airy mesh, it gives this next-to-nothing Cheeky an on-trend upgrade.\n• Low rise\n• Sheer mesh with velvety, flocked plaid pattern\n• 360º Stretch moves with you\n• Nearly invisible finish under clothing\n• Cotton gusset panel\n• Minimal back coverage: lots of cheek peek\n• Machine wash\n• Imported",
    "fab": "Body: 64% Polyamide 36% Elastane Flocking: 100% Polyamide\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295841.jpg",
    "sizes": [
     "XS",
@@ -19650,6 +19856,8 @@
    "desc": "Airy mesh and a chic, snakeskin pattern all on our best-selling No-Show Panty? We're sold. With curve-hugging stretch and edges that banish visible Panty lines, this Cheeky is an everyday essential that keeps your style sleek.\n• Low rise\n• Sheer mesh with snakeskin pattern\n• 360º Stretch moves with you\n• Nearly invisible finish under clothing\n• Cotton gusset panel\n• Minimal back coverage: lots of cheek peek\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 79% Recycled Polyamide 21% Elastane Trim: 82% Recycled Polyamide 18% Elastane Gusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11290376.jpg",
    "sizes": [
     "XS",
@@ -19704,6 +19912,8 @@
    "desc": "Airy mesh and a chic, snakeskin pattern all on our best-selling No-Show Panty? We're sold. With curve-hugging stretch and edges that banish visible Panty lines, this full-coverage Brief is an everyday essential that keeps your style sleek.\n• High rise\n• Sheer mesh with snakeskin pattern\n• 360º Stretch moves with you\n• Nearly invisible finish under clothing\n• Cotton gusset panel\n• Full back coverage: shows curves\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 79% Recycled Polyamide 21% Elastane Trim: 82% Recycled Polyamide 18% Elastane Gusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11290375.jpg",
    "sizes": [
     "XS",
@@ -19761,6 +19971,8 @@
    "desc": "Experience shape-defining stretch and seam-free comfort in an everyday Bikini Panty. Our super-soft fabric is elevated with an on-trend snakeskin pattern and finished with a no-dig waistband.\n• Low rise\n• Soft elastic waistband\n• Buttery, stretchy fabric for total comfort\n• Snakeskin jacquard pattern\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 92% Polyamide 8% Polyester\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11290496.jpg",
    "sizes": [
     "S",
@@ -19811,6 +20023,8 @@
    "desc": "Throwback inspiration meets right-now styling with the ultra-flattering, French-cut Brief. Crafted in our skin-loving blend of top-quality cotton and buttery modal with a hint of stretch for super softness and unmatched comfort. Finished with our cool, oversized logo band, now sparked with glittery, metallic threads for a little signature shine.\n• Flattering French cut\n• High rise\n• High-cut leg\n• Exploded Logo detailing with shimmery metallic threads\n• Supersoft and stretchy waistband\n• Crafted in our premium blend featuring US Cotton grown on family farms\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 89% Polyamide 8% Elastane 3% Other Fiber\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11295376.jpg",
    "sizes": [
     "XS",
@@ -19865,6 +20079,8 @@
    "desc": "Underwear that's self-care, this high-waist Modern Brief is crafted in our skin-loving blend of top-quality cotton and buttery modal with a hint of stretch for super softness and unmatched comfort. Finished with our cool, oversized logo band, now sparked with glittery, metallic threads for a little signature shine.\n• High rise\n• Exploded Logo detailing with shimmery metallic threads\n• Supersoft and stretchy waistband\n• Crafted in our premium blend featuring US Cotton grown on family farms\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 89% Polyamide 8% Elastane 3% Other Fiber\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11295381.jpg",
    "sizes": [
     "XS",
@@ -19926,6 +20142,8 @@
    "desc": "Simply comfortable in our soft-and-stretchy, premium cotton blend, this full-coverage Brief Panty gets dressed up with a glimmery metallic print. Finished with our slim, lay-flat logo waistband.\n• Mid rise\n• High-cut leg\n• Logo elastic waistband is supersoft and stretchy, with a nearly invisible finish under clothes\n• Crafted in our premium blend featuring US Cotton grown on family farms\n• Foil metallic print\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 10.5,
+   "discount": 62,
    "cover": "img/covers/11295394.jpg",
    "sizes": [
     "XS",
@@ -19983,6 +20201,8 @@
    "desc": "The Takeaway: Introducing our NEW Wildflower lace\nSo pretty, it’s wild. So soft, you’ll fall hard. This quintessential Bikini Panty is cut in our sweet new ForeverStretch™ lace to serve up the daily comfort you want with a big ol' side of flirty. Skip getting yourself the bouquet and pair with the matching Wink Bra, instead.\n• PINK Wink™ = flirty and fun, just like you\n• Rise: low\n• Strappy waistbands\n• NEW! Wildflower lace trim: super-soft with ForeverStretch™ technology\n• 100% cotton gusset\n• Moderate back coverage: shows a little, but not all\n• Imported",
    "fab": "Body: 69% Recycled Polyamide 28% Elastane 3% Other Fiber\nGusset: 100% Cotton\nTrim: 58% Recycled Polyamide 25% Elastane 17% Polyamide\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.95,
+   "discount": 69,
    "cover": "img/covers/11299678.jpg",
    "sizes": [
     "XS",
@@ -20026,6 +20246,8 @@
    "desc": "Sweet nothings. This fits-just-right, everyday Panty is extra-soft and comfy—from the premium cotton-modal fabric to the stretchy lace trim. So lightweight and airy, it feels like wearing nothing at all according to our customers. A velvet lingerie bow is the finishing touch.\n• Low rise\n• Crafted in our premium blend featuring US Cotton grown on family farms\n• Supersoft, stretchy lace trim\n• Velvet bow accent\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "body/gusset: 57% Cotton/ 38% Modal/ 5% Elastane\nlace: 61% Recycled Polyamide/ 28% Polyamide/ 11% Elastane\nExclusive of decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11295515.jpg",
    "sizes": [
     "M",
@@ -20061,6 +20283,8 @@
    "desc": "Your go-to, everyday Hiphugger is updated with unmistakable Victoria's Secret style. Our premium, US-cotton blend makes for super softness and unmatched comfort while our new, oversized-logo waistband adds chic-and-sporty edge.\n• Mid rise\n• New, Exploded Logo elastic waistband is supersoft and stretchy\n• Crafted in our premium, soft-touch blend featuring US Cotton grown on family farms\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 49% Polyamide 37% Polyester 14% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11281846.jpg",
    "sizes": [
     "XS",
@@ -20104,6 +20328,8 @@
    "desc": "Stretchy, lightweight mesh gives this airy Brief its next-to-nothing feel. Made to seemingly disappear under even your tightest clothes, our No-Show styles help keep your look streamlined.\n• High rise\n• Sheer mesh with 360º Stretch\n• Seam detail at center-back\n• Nearly invisible finish under clothing\n• Cotton gusset panel\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body: 64% Polyamide 36% Elastane\nGusset: 100% Cotton Exclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11285535.jpg",
    "sizes": [
     "XS",
@@ -20147,6 +20373,8 @@
    "desc": "Your favorite seam-free Boyshort Panty—crafted in super-stretchy, curve-clinging fabric with a comfy, no-dig waistband—gets a chic upgrade with our signature monogram pattern.\n• Mid rise\n• Soft logo elastic waistband\n• Buttery smooth, stretchy fabric for total comfort\n• Allover monogram logo pattern\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 72% Polyester 21% Polyamide 7% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11290485.jpg",
    "sizes": [
     "XS",
@@ -20190,6 +20418,8 @@
    "desc": "Seamless, sexy, and stays where it should, this comfy Panty is nearly undetectable under clothes. Upgraded this season with a subtle, tonal-plaid pattern.\n• Low rise\n• Soft elastic waistband with embossed logo\n• Buttery soft, stretchy fabric for total comfort\n• Textured plaid pattern\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 47% Polyester 37% Polyamide 16% Elastane Exclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295848.jpg",
    "sizes": [
     "XS",
@@ -20233,6 +20463,8 @@
    "desc": "Comfy and cute—what more could you want from your seam-free, everyday Brief Panty? A sweet striped pattern details the buttery fabric, topped with our smooth logo waistband that stays put without digging.\n• Mid rise\n• Soft logo elastic waistband\n• High-cut leg\n• Buttery smooth, stretchy fabric for total comfort\n• Striped jacquard pattern\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body: 78% Polyamide 12% Polyester 10% Elastane\nGusset: 78% Polyamide 13% Elastane 9% Polyester\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11290298.jpg",
    "sizes": [
     "XS",
@@ -20274,6 +20506,8 @@
    "desc": "Your favorite seam-free Brief Panty—crafted in super-stretchy, curve-clinging fabric with a comfy, no-dig waistband—gets a chic upgrade with our signature monogram pattern.\n• Mid rise\n• Soft logo elastic waistband\n• High-cut leg\n• Buttery smooth, stretchy fabric for total comfort\n• Allover monogram logo pattern\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 72% Polyester 21% Polyamide 7% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11290489.jpg",
    "sizes": [
     "XS",
@@ -20315,6 +20549,8 @@
    "desc": "Seamless, sexy, and stays where it should, this comfy Panty is nearly undetectable under clothes. Upgraded this season with a subtle, tonal-plaid pattern.\n• Mid rise\n• Soft elastic waistband with embossed logo\n• High-cut leg\n• Buttery soft, stretchy fabric for total comfort\n• Textured plaid pattern\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 47% Polyester 37% Polyamide 16% Elastane Exclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295853.jpg",
    "sizes": [
     "L"
@@ -20348,6 +20584,8 @@
    "desc": "Your favorite seam-free Hiphugger Panty—crafted in super-stretchy, curve-clinging fabric with a comfy, no-dig waistband—gets a chic upgrade with our signature monogram pattern.\n• Low rise\n• Soft logo elastic waistband\n• Buttery smooth, stretchy fabric for total comfort\n• Allover monogram logo pattern\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 72% Polyester 21% Polyamide 7% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11290494.jpg",
    "sizes": [
     "XS",
@@ -20385,6 +20623,8 @@
    "desc": "Your favorite seam-free Hiphugger Panty—crafted in super-stretchy, curve-clinging fabric with a comfy, no-dig logo waistband—gets a chic upgrade with our signature monogram pattern.\n• Low rise\n• Soft logo elastic waistband\n• Buttery smooth, stretchy fabric for total comfort\n• Allover monogram logo pattern\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 72% Polyester 21% Polyamide 7% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11290604.jpg",
    "sizes": [
     "XS",
@@ -20426,6 +20666,8 @@
    "desc": "Comfy and cute—what more could you want from your seam-free, everyday Boyshort Panty? A sweet striped pattern details the buttery fabric, topped with our smooth logo waistband that stays put without digging. Here, designed with a retro-style, super-low rise.\n• Low rise\n• Soft logo elastic waistband\n• Buttery smooth, stretchy fabric for total comfort\n• Striped jacquard pattern\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body: 78% Polyamide 12% Polyester 10% Elastane\nGusset: 78% Polyamide 13% Elastane 9% Polyester\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11290484.jpg",
    "sizes": [
     "XS",
@@ -20469,6 +20711,8 @@
    "desc": "Experience shape-defining stretch, seam-free comfort, and stay-put fit—all in this everyday Brief Panty. This season, the super-soft fabric is elevated with a dainty dot print and finished with our no-dig logo waistband.\n• Mid rise\n• Soft logo elastic waistband\n• High-cut leg\n• Buttery smooth, stretchy fabric for total comfort\n• Polka dot jacquard pattern\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body: 62% Polyamide 27% Polyester 11% Elastane\nGusset: 62% Polyamide 27% Polyester 11% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11295855.jpg",
    "sizes": [
     "XS",
@@ -20508,6 +20752,8 @@
    "desc": "Underwear that's self-care, this everyday Boyshort is crafted in our skin-loving blend of top-quality cotton and buttery modal with a hint of stretch for super softness and unmatched comfort. Finished with our cool, oversized logo band, now sparked with glittery, metallic threads for a little signature shine.\n• Mid rise\n• Exploded Logo detailing with shimmery metallic threads\n• Supersoft and stretchy waistband\n• Crafted in our premium blend featuring US Cotton grown on family farms\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 89% Polyamide 8% Elastane 3% Other Fiber\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11293752.jpg",
    "sizes": [
     "XS",
@@ -20547,6 +20793,8 @@
    "desc": "Underwear that's self-care, this everyday Hiphugger is crafted in our skin-loving blend of top-quality cotton and buttery modal with a hint of stretch for super softness and unmatched comfort. Finished with our cool, oversized logo band, now sparked with glittery, metallic threads for a little signature shine.\n• Mid rise\n• Exploded Logo detailing with shimmery metallic threads\n• Supersoft and stretchy waistband\n• Crafted in our premium blend featuring US Cotton grown on family farms\n• Full back coverage: shows curves\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton 38% Modal 5% Elastane\nWaistband: 89% Polyamide 8% Elastane 3% Other Fiber\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 12.5,
+   "discount": 68,
    "cover": "img/covers/11293756.jpg",
    "sizes": [
     "XS",
@@ -20590,6 +20838,8 @@
    "desc": "Impossibly soft meets irresistibly shimmery in our luxe signature lace sparked with metallic threads. Add it to your collection with this perfectly proportioned Cheeky Panty that's top-rated for fit and comfort.\n• Low rise\n• Our softest, stretchiest lace ever\n• Shimmery metallic threads\n• Knit-in logo detailing\n• Cotton gusset panel\n• Minimal back coverage: lots of cheek peek\n• Partially made from recycled materials\n• Machine wash\n• Imported",
    "fab": "Body: 69% Recycled Polyamide 15% Polyamide 12% Elastane 4% Other Fiber\nTrim: 67% Recycled Polyamide 19% Polyamide 11% Elastane 3% Other Fiber\nGusset: 100% Cotton\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 14.5,
+   "discount": 72,
    "cover": "img/covers/11295655.jpg",
    "sizes": [
     "XS",
@@ -20633,6 +20883,8 @@
    "desc": "Comfy and cool. Our classic String Bikini comes in a cotton-modal blend that's buttery soft, with a touch of stretch.\n• Mid rise\n• String waist\n• Moderate back coverage: shows a little but not all\n• Machine wash\n• Imported",
    "fab": "Body/Gusset: 57% Cotton, 38% Modal, 5% Elastane\nExclusive of Decoration",
    "price": 4,
+   "orig_price": 10.5,
+   "discount": 62,
    "cover": "img/covers/11277079.jpg",
    "sizes": [
     "XS",
